@@ -12,7 +12,7 @@ promnesia = {git = "https://github.com/karlicoss/promnesia.git", rev = "master",
 #hypexport = {git = "https://github.com/karlicoss/hypexport.git"}
 #ipython = "^8.3.0"
 #browserexport = "^0.2.6"
-hpi = {git = "https://github.com/karlicoss/hpi.git", rev = "master", extras = ["optional"]}
+hpi = {git = "https://github.com/karlicoss/hpi.git", rev = "87f1dbb28648b6f185a1a3067b75a216c24bda2a", extras = ["optional"]}
 rexport = {git = "https://github.com/karlicoss/rexport"}
 hypexport = {git = "https://github.com/karlicoss/hypexport"}
 ipython = "^8.6.0"
